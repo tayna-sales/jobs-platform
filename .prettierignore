@@ -1,0 +1,8 @@
+# Gerado pelo pnpm
+pnpm-lock.yaml
+
+# Documentação escrita à mão
+*.md
+
+# Arquivos e pastas que começam com ponto na raiz
+/.*
