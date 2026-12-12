@@ -1,0 +1,19 @@
+# Dependências
+node_modules/
+
+# Código gerado pelo build
+dist/
+
+# Relatórios de cobertura de testes
+coverage/
+
+# Variáveis de ambiente (segredos)
+.env*
+!.env.example
+
+# Logs
+*.log
+
+# Arquivos do sistema operacional
+.DS_Store
+Thumbs.db
